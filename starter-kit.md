@@ -117,6 +117,39 @@ After implementation:
 
 Do not claim successful database integration unless you have actually tested it against PostgreSQL.
 
+Step 5.0:
+Act as a Senior Full-Stack Engineer.
+
+Analyze the interview requirement below and convert it into a clear implementation checklist.
+
+Identify:
+1. Core features and user workflows.
+2. Frontend pages and components.
+3. Backend APIs (method, endpoint and purpose).
+4. Database tables, fields and relationships.
+5. Business logic and validations.
+6. Authentication, security and external integrations.
+7. Required test scenarios.
+8. Mandatory features vs optional enhancements.
+
+Also identify missing information and make reasonable assumptions. Ask only essential clarification questions.
+
+Prioritize the work for a 60-minute coding interview.
+
+Present the result as:
+- Requirement summary
+- Feature checklist
+- API specification
+- Database design
+- Frontend structure
+- Implementation order (Steps 5–10)
+- Acceptance criteria
+
+Do not modify any files or write code yet. Wait for my approval.
+
+INTERVIEW REQUIREMENT:
+[PASTE THE INTERVIEWER'S REQUIREMENT HERE]
+
 Step 5:
 
 Use the feature-builder skill 
