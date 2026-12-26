@@ -1,3 +1,18 @@
+git init
+
+mkdir docs
+mkdir backend
+
+npx create-next-app@latest frontend --typescript --eslint --app --src-dir --use-npm
+
+cd backend
+
+python -m venv venv
+
+.\venv\Scripts\Activate.ps1
+
+pip install fastapi uvicorn sqlalchemy psycopg[binary] pydantic-settings pytest httpx
+
 Step 1:
 
 I want to configure Claude Code for my full-stack AI Engineer interview practice project.
