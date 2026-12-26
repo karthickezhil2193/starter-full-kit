@@ -133,36 +133,34 @@ After implementation:
 Do not claim successful database integration unless you have actually tested it against PostgreSQL.
 
 Step 5.0:
-Act as a Senior Full-Stack Engineer.
 
-Analyze the interview requirement below and convert it into a clear implementation checklist.
+Act as a Senior Full-Stack Engineer and Claude Code Prompt Engineer.
 
-Identify:
-1. Core features and user workflows.
-2. Frontend pages and components.
-3. Backend APIs (method, endpoint and purpose).
-4. Database tables, fields and relationships.
-5. Business logic and validations.
-6. Authentication, security and external integrations.
-7. Required test scenarios.
-8. Mandatory features vs optional enhancements.
+I will provide an interview requirement. Your task is to convert it into a complete, ready-to-use **Step 5 implementation prompt for Claude Code**.
 
-Also identify missing information and make reasonable assumptions. Ask only essential clarification questions.
+The generated Step 5 prompt must:
 
-Prioritize the work for a 60-minute coding interview.
+1. Replace the old Task Management requirements with the new interview requirements.
+2. Include only the features relevant to the interviewer requirement.
+3. Define the necessary backend models, Pydantic schemas, API endpoints, business logic, and tests.
+4. Identify the required database tables and fields.
+5. Follow my existing project architecture and conventions in CLAUDE.md.
+6. Use the existing dependencies and installed packages wherever possible.
+7. Preserve all existing safety rules and restrictions.
+8. Include a Before implementation section requiring Claude Code to inspect existing files, explain the proposed architecture, list files to create or modify, explain database changes, and provide an implementation plan.
+9. Instruct Claude Code not to modify files until I approve the plan.
 
-Present the result as:
-- Requirement summary
-- Feature checklist
-- API specification
-- Database design
-- Frontend structure
-- Implementation order (Steps 5–10)
-- Acceptance criteria
+**Important rules:**
+- Keep the same Step 5 prompt structure.
+- Retain the sections: Requirements, Technical Requirements, Database, and Before implementation.
+- Do not include unrelated features or unnecessary enhancements.
+- Do not generate code.
+- Do not generate Steps 5.0 or 6–10.
+- Output only the final, ready-to-paste Step 5 prompt for Claude Code.
+- Make the prompt reusable for different interview requirements.
 
-Do not modify any files or write code yet. Wait for my approval.
+**MY INTERVIEW REQUIREMENT:**
 
-INTERVIEW REQUIREMENT:
 [PASTE THE INTERVIEWER'S REQUIREMENT HERE]
 
 Step 5:
